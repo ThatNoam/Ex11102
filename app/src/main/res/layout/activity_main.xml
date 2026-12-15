@@ -7,13 +7,75 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="1dp">
+
+        <EditText
+            android:id="@+id/etStart"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="10"
+            android:ems="10"
+            android:hint="starting number"
+            android:inputType="number"
+            android:textAlignment="center"
+            android:textSize="40sp" />
+
+        <EditText
+            android:id="@+id/etStep"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="10"
+            android:ems="10"
+            android:hint="step"
+            android:inputType="number"
+            android:textAlignment="center"
+            android:textSize="40sp" />
+
+        <RadioGroup
+            android:id="@+id/rgBase"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="20">
+
+            <RadioButton
+                android:id="@+id/rbDec"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="decimal"
+                android:textAlignment="textStart"
+                android:textSize="40sp" />
+
+            <RadioButton
+                android:id="@+id/rbBin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="binary"
+                android:textAlignment="textStart"
+                android:textSize="40sp" />
+
+            <RadioButton
+                android:id="@+id/rbHex"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="hex"
+                android:textSize="40sp" />
+
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="20"
+            android:backgroundTint="@color/black"
+            android:text="next"
+            android:textSize="40sp"
+            app:cornerRadius="0dp" />
+    </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
